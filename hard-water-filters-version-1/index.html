@@ -194,6 +194,10 @@ body .fsa-hw section.white+section.white,body .fsa-hw section.alt+section.alt{pa
 body .fsa-hw section>.w>:last-child,body .fsa-hw section>.w>:last-child>:last-child,body .fsa-hw .faq>:last-child{margin-bottom:0}
 /* Product photos have white backgrounds, so the image area is plain white to match */
 body .fsa-hw .card .ph{background:#fff}
+/* Before/after slider: fits in one screen under the sticky header and stays in view while the text scrolls (desktop) */
+@media(min-width:1001px){
+body .fsa-hw #fsa-hw-ba{position:sticky;top:154px;align-self:start;aspect-ratio:auto;width:100%;height:clamp(380px,calc(100svh - 222px),540px)}
+}
 /* ScaleSoft explainer video */
 body .fsa-hw .vid{max-width:960px;margin:36px auto 44px}
 body .fsa-hw .vid-frame{position:relative;aspect-ratio:848/480;border-radius:22px;overflow:hidden;background:#001a56;box-shadow:0 2px 4px rgba(0,26,86,.08),0 32px 64px -36px rgba(0,26,86,.6)}
