@@ -1,6 +1,6 @@
 # FSA design preview
 
-Static design previews for two Filter Systems Australia pages, prepared by Synapse Tech Solutions. Each page comes in two versions so they can be compared side by side.
+Static design previews for two Filter Systems Australia pages. Each page comes in two versions so they can be compared side by side.
 
 These are previews only. They are not the live Filter Systems Australia website, and forms, cart and checkout do not work here.
 
