@@ -14,7 +14,7 @@ These are previews only. They are not the live Filter Systems Australia website,
 - **Version 1** is built inside FSA's current site design.
 - **Version 2** is an alternative design.
 
-Both versions sit inside a copy of the live site's header, menu and footer. Search, cart, wishlist and sign-in only link to the live site.
+Version 1 sits inside a copy of the live site's header, menu and footer. Version 2 pages carry their own header and navigation. On both, search, cart, wishlist and sign-in only link to the live site.
 
 The root [`index.html`](index.html) links to all four previews.
 
@@ -31,7 +31,7 @@ robots.txt                         Blocks all crawlers
 .nojekyll                          Serve files as-is on GitHub Pages
 ```
 
-Each page is a single self-contained `index.html` with its styles and content images inlined. Fonts are hosted in `assets/fonts`: the same Work Sans files the live site serves, plus Libre Caslon Text as the heading fallback, both under the SIL Open Font Licence. The header and footer use the logo, icons and badges served from the live Filter Systems Australia site. The Version 1 hard water page also plays the ScaleSoft® explainer video from `assets/`. There is no build step and no dependencies.
+Each page is a single self-contained `index.html` with its styles and content images inlined. Version 1 uses fonts hosted in `assets/fonts`: the same Work Sans files the live site serves, plus Libre Caslon Text as the heading fallback, both under the SIL Open Font Licence. Version 2 loads Work Sans (and Fraunces on the blog) from Google Fonts. Headers and footers use the logo, icons and badges served from the live Filter Systems Australia site. Both hard water pages play the ScaleSoft® explainer video from `assets/` (Version 2 uses the 1080p file). There is no build step and no dependencies.
 
 ## Viewing locally
 
