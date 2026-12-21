@@ -26,12 +26,12 @@ hard-water-filters-version-1/      Category page, current design
 hard-water-filters-version-2/      Category page, alternative design
 rainwater-safety-version-1/        Blog article, current design
 rainwater-safety-version-2/        Blog article, alternative design
-assets/                            Explainer video and its poster image
+assets/                            Explainer video, poster image and web fonts
 robots.txt                         Blocks all crawlers
 .nojekyll                          Serve files as-is on GitHub Pages
 ```
 
-Each page is a single self-contained `index.html` with its styles and content images inlined. Each page also loads Work Sans and Libre Caslon Text from Google Fonts, and the header and footer use the logo, icons and badges served from the live Filter Systems Australia site. The Version 1 hard water page also plays the ScaleSoft® explainer video from `assets/`. There is no build step and no dependencies.
+Each page is a single self-contained `index.html` with its styles and content images inlined. Fonts are hosted in `assets/fonts`: the same Work Sans files the live site serves, plus Libre Caslon Text as the heading fallback, both under the SIL Open Font Licence. The header and footer use the logo, icons and badges served from the live Filter Systems Australia site. The Version 1 hard water page also plays the ScaleSoft® explainer video from `assets/`. There is no build step and no dependencies.
 
 ## Viewing locally
 
