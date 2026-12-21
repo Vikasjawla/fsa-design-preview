@@ -1,0 +1,53 @@
+# FSA design preview
+
+Static design previews for two Filter Systems Australia pages, prepared by Synapse Tech Solutions. Each page comes in two versions so they can be compared side by side.
+
+These are previews only. They are not the live Filter Systems Australia website, and forms, cart and checkout do not work here.
+
+## Pages
+
+| Page | Type | Version 1 | Version 2 |
+| --- | --- | --- | --- |
+| Hard Water Filters for Australian Homes | Category page | [hard-water-filters-version-1](hard-water-filters-version-1/) | [hard-water-filters-version-2](hard-water-filters-version-2/) |
+| Is Rainwater Safe to Drink? | Blog article | [rainwater-safety-version-1](rainwater-safety-version-1/) | [rainwater-safety-version-2](rainwater-safety-version-2/) |
+
+- **Version 1** is built inside FSA's current site design.
+- **Version 2** is an alternative design.
+
+The root [`index.html`](index.html) links to all four previews.
+
+## Structure
+
+```
+index.html                         Preview index
+hard-water-filters-version-1/      Category page, current design
+hard-water-filters-version-2/      Category page, alternative design
+rainwater-safety-version-1/        Blog article, current design
+rainwater-safety-version-2/        Blog article, alternative design
+robots.txt                         Blocks all crawlers
+.nojekyll                          Serve files as-is on GitHub Pages
+```
+
+Each page is a single self-contained `index.html` with its styles and images inlined (Version 2 also loads the Work Sans font from Google Fonts). There is no build step and no dependencies.
+
+## Viewing locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Hosting
+
+The repo is set up for GitHub Pages: enable Pages on the `main` branch (root folder) in the repository settings.
+
+## Search engines
+
+The previews are kept out of search results. `robots.txt` disallows all crawling, and every page carries `noindex, nofollow` meta tags. Links on the pages point to the live Filter Systems Australia site.
+
+## Ownership
+
+Filter Systems Australia names, product details and branding belong to Filter Systems Australia. This repository holds design previews for review only.
