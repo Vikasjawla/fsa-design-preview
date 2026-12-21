@@ -12,7 +12,7 @@ These are previews only. They are not the live Filter Systems Australia website,
 | Is Rainwater Safe to Drink? | Blog article | [rainwater-safety-version-1](rainwater-safety-version-1/) | [rainwater-safety-version-2](rainwater-safety-version-2/) |
 
 - **Version 1** is built inside FSA's current site design.
-- **Version 2** is an alternative design.
+- **Version 2** is an alternative design inside a copy of the live site's header, menu and footer. Search, cart, wishlist and sign-in only link to the live site.
 
 The root [`index.html`](index.html) links to all four previews.
 
@@ -28,7 +28,7 @@ robots.txt                         Blocks all crawlers
 .nojekyll                          Serve files as-is on GitHub Pages
 ```
 
-Each page is a single self-contained `index.html` with its styles and images inlined (Version 2 also loads the Work Sans font from Google Fonts). There is no build step and no dependencies.
+Each page is a single self-contained `index.html` with its styles and content images inlined. Version 2 also loads Work Sans and Libre Caslon Text from Google Fonts, and its header and footer use the logo, icons and badges served from the live Filter Systems Australia site. There is no build step and no dependencies.
 
 ## Viewing locally
 
