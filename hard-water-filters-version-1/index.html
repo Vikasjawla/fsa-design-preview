@@ -183,6 +183,15 @@ body .fsa-hw .chooser .opt label{padding:10px 14px}
 body .fsa-hw .card .badge{z-index:2}
 /* Centre trailing arrows on their link text */
 body .fsa-hw .head-row>a,body .fsa-hw .last>a{display:inline-flex;align-items:center;gap:6px}
+/* Section spacing: one value for the top and bottom of every section */
+body .fsa-hw{--sec:72px}
+@media(max-width:1000px){body .fsa-hw{--sec:56px}}
+@media(max-width:640px){body .fsa-hw{--sec:44px}}
+body .fsa-hw section,body .fsa-hw section.hero{padding-top:var(--sec);padding-bottom:var(--sec)}
+/* neighbouring sections on the same background read as one band, so they share one gap instead of doubling it */
+body .fsa-hw section.white+section.white,body .fsa-hw section.alt+section.alt{padding-top:0}
+/* no stray margin under the last item in a section */
+body .fsa-hw section>.w>:last-child,body .fsa-hw section>.w>:last-child>:last-child,body .fsa-hw .faq>:last-child{margin-bottom:0}
 /* ScaleSoft explainer video */
 body .fsa-hw .vid{max-width:960px;margin:36px auto 44px}
 body .fsa-hw .vid-frame{position:relative;aspect-ratio:848/480;border-radius:22px;overflow:hidden;background:#001a56;box-shadow:0 2px 4px rgba(0,26,86,.08),0 32px 64px -36px rgba(0,26,86,.6)}
@@ -230,7 +239,7 @@ body .fsa-hw .cost{top:146px}
 </div>
 <nav class="fsa-nav" id="fsa-nav" aria-label="Main menu"><ul><li><a href="https://www.filtersystemsaustralia.com.au/shop-by-product.html" aria-current="page">Shop By Product</a></li><li><a href="https://www.filtersystemsaustralia.com.au/about-us">About Us</a></li><li><a href="https://www.filtersystemsaustralia.com.au/reviews">Reviews</a></li><li><a href="https://www.filtersystemsaustralia.com.au/blog">Blog</a></li><li><a href="https://www.filtersystemsaustralia.com.au/contact">Contact</a></li><li><a href="https://www.filtersystemsaustralia.com.au/installer-finder">Find An Installer</a></li></ul></nav>
 </header>
-<div style="padding:0 0 40px">
+<div>
 
 <!-- ===== PART A ===== -->
 <style>/* FSA hard water category page. Every rule is scoped to .fsa-hw so the theme is untouched. */
@@ -609,7 +618,7 @@ body.category-hard-water-filters .page-title-wrapper{display:none} /* the hero c
 </div>
 </div></div></section></div>
 <!-- ===== PART B ===== -->
-<div class="fsa-hw"><section class="white" id="shop-hard-water-filters" style="padding-top:24px"><div class="w">
+<div class="fsa-hw"><section class="white" id="shop-hard-water-filters"><div class="w">
 <div class="head-row"><div><h2>Shop Hard Water Filters</h2></div>
 <a href="#hard-water-filter-vs-water-softener-vs-reverse-osmosis">How they compare with softeners and RO <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 <!--PRODUCTS-START-->
@@ -679,7 +688,7 @@ body.category-hard-water-filters .page-title-wrapper{display:none} /* the hero c
 <div class="callout"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span><b>One unit treats every outlet</b>A hard water filter for a home sits where water enters the house. This point-of-entry position means the filter treats the water for the whole house.</span></div>
 </div>
 </div>
-</div></section><section class="white" style="padding-top:0"><div class="w">
+</div></section><section class="white"><div class="w">
 <div class="center"><h2 id="how-does-a-whole-house-hard-water-filter-work">How Does a Whole House Hard Water Filter Work?</h2>
 <p class="lead">A whole house hard water filter works in 3 stages where water enters your home, in the order the water passes through them.</p></div>
 <figure class="vid" id="how-it-works-video">
@@ -726,7 +735,7 @@ document.querySelectorAll('a[href="#how-it-works-video"]').forEach(function(a){a
 <div class="scale"><div><b>Soft</b>under 60</div><div><b>Good quality</b>60 to 200</div><div><b>Increasing scaling</b>200 to 500</div></div>
 <p class="src">Sources: Sydney Water; Seqwater Brisbane zone, 12 months to October 2026; Melbourne Water, data updated October 2024; ADWG (NHMRC). Bars drawn on a 0 to 500 mg/L scale.</p>
 </div>
-</div></div></section><section class="alt" style="padding-top:0"><div class="w">
+</div></div></section><section class="alt"><div class="w">
 <div class="center"><h2 id="what-are-the-benefits-of-a-hard-water-filter">What Are the Benefits of a Hard Water Filter?</h2>
 <p class="lead">The benefits include less scale in your hot water system, longer life for taps and appliances, better-tasting water and no salt, power or drain to manage.</p></div>
 <ul class="ben">
