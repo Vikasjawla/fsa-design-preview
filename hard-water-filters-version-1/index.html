@@ -179,6 +179,10 @@ body .fsa-hw .chooser .opts,body .fsa-hw .chooser .opts.two{grid-template-column
 body .fsa-hw .chooser .opt label{padding:10px 14px}
 }
 @media(max-width:1023px){body .fsa-hw .chooser-models>p:first-child,body .fsa-hw .chooser-models h3+p{font-size:16px}}
+/* Keep the product tag above the image while the image zooms on hover */
+body .fsa-hw .card .badge{z-index:2}
+/* Centre trailing arrows on their link text */
+body .fsa-hw .head-row>a,body .fsa-hw .last>a{display:inline-flex;align-items:center;gap:6px}
 /* ScaleSoft explainer video */
 body .fsa-hw .vid{max-width:960px;margin:36px auto 44px}
 body .fsa-hw .vid-frame{position:relative;aspect-ratio:848/480;border-radius:22px;overflow:hidden;background:#001a56;box-shadow:0 2px 4px rgba(0,26,86,.08),0 32px 64px -36px rgba(0,26,86,.6)}
